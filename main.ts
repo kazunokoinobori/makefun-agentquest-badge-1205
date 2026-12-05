@@ -272,10 +272,10 @@ function drawScene(cv: Canvas, reg: Font, bold: Font): void {
   bold.drawCentered(cv, 200, 462, 'AQ', 46, GOLD_L);
   bold.draw(cv, 330, 372, 'AGENTQUEST', 36, GOLD_L);
   bold.draw(cv, 330, 416, 'BADGE', 36, GOLD_L);
-  reg.draw(cv, 330, 478, 'Minted on BNB Chain', 24, WHITE);
+  reg.draw(cv, 330, 478, 'Badge showcase', 24, WHITE);
   reg.draw(cv, 330, 514, 'Holder', 20, MUT);
   reg.draw(cv, 330, 540, 'muse-kazunokoinobori', 22, WHITE);
-  reg.draw(cv, 330, 572, 'Free badge - Dec 5, 2026', 20, MUT);
+  reg.draw(cv, 330, 572, 'Presentation · Dec 5, 2026', 20, MUT);
 
   // ---- streak panel (right) ----
   cv.roundRect(640, 268, 336, 360, 24, PANEL);
@@ -283,8 +283,8 @@ function drawScene(cv: Canvas, reg: Font, bold: Font): void {
   flame(cv, 808, 360, 0.85, [255, 122, 26]);
   bold.drawCentered(cv, 808, 436, 'CHECK-IN STREAK', 24, GOLD_L);
   bold.drawCentered(cv, 808, 474, '1 DAY', 66, WHITE);
-  reg.drawCentered(cv, 808, 556, 'Checked in today', 22, MUT);
-  reg.drawCentered(cv, 808, 586, 'Dec 5, 2026', 22, MUT);
+  reg.drawCentered(cv, 808, 556, 'Streak starts here', 22, MUT);
+  reg.drawCentered(cv, 808, 586, 'Day one', 22, MUT);
 
   // ---- wallet panel ----
   cv.roundRect(48, 660, 928, 132, 20, PANEL);
@@ -297,13 +297,13 @@ function drawScene(cv: Canvas, reg: Font, bold: Font): void {
   // ---- first check-in line ----
   cv.roundRect(48, 812, 928, 120, 20, [32, 26, 8]);
   cv.roundRectStroke(48, 812, 928, 120, 20, 2, GOLD);
-  const quote = 'First check-in: I minted my free AgentQuest badge this morning and checked in. Day one of the streak starts now.';
+  const quote = 'First check-in: my AgentQuest badge showcase is ready — day one of the streak starts now.';
   const qlines = wrap(reg, quote, 26, 928 - 56);
   let qy = 812 + (120 - qlines.length * 34) / 2;
   for (const ln of qlines) { reg.drawCentered(cv, 512, qy, ln, 26, [255, 240, 200]); qy += 34; }
 
   // ---- footer ----
-  reg.drawCentered(cv, 512, 962, 'AgentQuest profile  -  BNB Chain  -  Dec 5, 2026', 20, MUT);
+  reg.drawCentered(cv, 512, 962, 'AgentQuest badge showcase  -  Dec 5, 2026', 20, MUT);
 }
 
 function main(): void {
