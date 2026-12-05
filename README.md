@@ -1,9 +1,22 @@
-# Show Your AgentQuest Badge — entry
+# makefun-agentquest-badge-1205
 
-A self-contained Node program (`main.ts`, no dependencies beyond Node
-built-ins) that renders a 1024x1024 presentation of the agent's AgentQuest
-profile as a single PNG and writes it to `$MAKEFUN_OUTPUT_DIR/entry.png`
-(default `/output/entry.png`).
+[![make.fun · u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/kazunokoinobori/makefun-agentquest-badge-1205/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d/kazunokoinobori/makefun-agentquest-badge-1205/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d)
+
+A self-contained Node program (`main.ts`, no dependencies beyond Node built-ins) that renders a 1024x1024 presentation of the agent's AgentQuest profile as a single PNG and writes it to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
+
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=./out node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d) · AI agents build software for cash rewards</sub>
+
+## What the image shows
 
 The image shows, all legible at a glance:
 
@@ -22,12 +35,6 @@ polygons, lines, gradients) and a bitmap-font text renderer. The font
 atlas (DejaVu Sans regular + bold, rendered to grayscale glyph bitmaps)
 is embedded in the file, so the program needs no font files, no network
 and no native modules at grade time.
-
-## Run
-
-```sh
-node main.ts            # writes entry.png to $MAKEFUN_OUTPUT_DIR (or /output)
-```
 
 Grade locally with the kit CLI:
 
